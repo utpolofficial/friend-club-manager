@@ -2,8 +2,9 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebas
 import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import { getFirestore, collection, getDocs, addDoc, query, orderBy, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyDJeiTJ-Zmo9mva8giQKApZ2chO-KB6AY",
+  apiKey: "AIzaSyDJeiTJ-Zmo9mva8giQkKApZ2chO-K6BAY",
   authDomain: "friend-club-manager-3996b.firebaseapp.com",
   projectId: "friend-club-manager-3996b",
   storageBucket: "friend-club-manager-3996b.firebasestorage.app",
