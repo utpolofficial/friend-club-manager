@@ -1,50 +1,10 @@
-<!doctype html>
-<html lang="bn">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#14532d"><link rel="manifest" href="manifest.json">
-<title>Friend Club Manager</title>
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f3f6f4;color:#17251c}
-header{background:#14532d;color:white;padding:18px 16px}header h1{margin:0;font-size:22px}header p{margin:4px 0 0;font-size:13px;opacity:.9}
-main{max-width:850px;margin:18px auto;padding:0 14px}.card{background:white;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #0000000c}
-h2{font-size:18px;margin:0 0 12px}.muted{color:#68756d;font-size:13px}
-input,select,button{width:100%;padding:12px;margin:6px 0;border:1px solid #cbd5ce;border-radius:9px;font:inherit}
-button{background:#166534;color:white;border:0;font-weight:650;cursor:pointer}button.secondary{background:#e5eee7;color:#14532d}button.danger{background:#9f2929}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.stat{background:#edf5ef;border-radius:10px;padding:12px}.stat b{font-size:20px;display:block}
-.hidden{display:none}.row{display:flex;gap:8px;align-items:center}.row button{width:auto;white-space:nowrap}
-.item{padding:10px 0;border-bottom:1px solid #edf0ed}.item:last-child{border:0}.right{float:right;font-weight:700}
-footer{text-align:center;color:#738078;font-size:12px;padding:20px}
-</style>
-</head>
-<body>
-<header><h1>Friend Club Manager</h1><p>বন্ধু ক্লাবের জমা, খরচ ও ঋণের হিসাব</p></header>
-<main>
-<section id="login" class="card">
-<h2>সদস্য লগইন</h2><p class="muted">তোমার নিবন্ধিত ইমেইল ও পাসওয়ার্ড ব্যবহার করো।</p>
-<input id="email" type="email" placeholder="ইমেইল ঠিকানা" autocomplete="username">
-<input id="password" type="password" placeholder="পাসওয়ার্ড" autocomplete="current-password">
-<button id="loginBtn">লগইন</button><p id="loginMsg" class="muted"></p>
-</section>
-<section id="app" class="hidden">
-<div class="row"><div style="flex:1"><b id="welcome"></b><div id="role" class="muted"></div></div><button id="logout" class="secondary">লগআউট</button></div>
-<div class="grid">
-<div class="stat"><span class="muted">মোট আয় / জমা</span><b id="income">৳0</b></div>
-<div class="stat"><span class="muted">মোট খরচ</span><b id="expense">৳0</b></div>
-<div class="stat"><span class="muted">বর্তমান উদ্বৃত্ত</span><b id="balance">৳0</b></div>
-</div>
-<section class="card"><h2>সদস্য তালিকা</h2><div id="members" class="muted">লোড হচ্ছে...</div></section>
-<section id="adminPanel" class="card hidden">
-<h2>নতুন হিসাব যোগ (শুধু Admin)</h2>
-<select id="kind"><option value="income">আয় / জমা</option><option value="expense">খরচ</option></select>
-<input id="amount" type="number" min="1" step="0.01" placeholder="টাকার পরিমাণ">
-<input id="description" type="text" placeholder="বিবরণ (যেমন: মাসিক জমা)">
-<input id="entryDate" type="date">
-<button id="addEntry">হিসাব সংরক্ষণ</button><p id="entryMsg" class="muted"></p>
-</section>
-<section class="card"><h2>হিসাবের ইতিহাস</h2><div id="entries" class="muted">লোড হচ্ছে...</div></section>
-</section>
-</main>
-<footer>Friend Club Manager · প্রাথমিক সংস্করণ</footer>
-<script type="module" src="app.js"></script>
-</body></html>
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDJeiTJ-Zmo9mva8giQkKApZ2chO-K6BAY",
+  authDomain: "friend-club-manager-3996b.firebaseapp.com",
+  projectId: "friend-club-manager-3996b",
+  storageBucket: "friend-club-manager-3996b.firebasestorage.app",
+  messagingSenderId: "227799680690",
+  appId: "1:227799680690:web:e59584eea12776f009ebab",
+  measurementId: "G-VW1T84SNK9"
+};
